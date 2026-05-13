@@ -1,7 +1,7 @@
 ---
 title: "Data assessment"
 subtitle: "Document your capstone project data"
-author: ""
+author: "Wycliffe"
 format:
   html:
     embed-resources: true
@@ -11,6 +11,11 @@ execute:
 editor_options:
   chunk_output_type: console
 ---
+
+```{r}
+library(usethis) 
+use_git_config(user.name = "wotieno", user.email = "wycliffeawino246@gmail.com")
+```
 
 ## Introduction
 
@@ -24,9 +29,9 @@ Follow the template below for each dataset you're considering.
 
 ### Dataset name and source
 
-**Name:**
+**Name: lsms-isa Tanzania combined panel data**
 
-**Source:**
+**Source:** <https://microdata.worldbank.org/catalog/3814/get-microdata>
 
 ### Description
 
@@ -45,25 +50,25 @@ Follow the template below for each dataset you're considering.
 **Does it contain personal identifiers?**
 
 -   [ ] Yes
--   [ ] No
+-   [x] No
 
 *If yes, which ones?*
 
 **Does it contain GPS coordinates?**
 
 -   [ ] Yes
--   [ ] No
+-   [x] No
 
 **Does it contain other sensitive information?**
 
 -   [ ] Yes
--   [ ] No
+-   [x] No
 
 *If yes, describe:*
 
 **Can you share it as-is, or does it need modification?**
 
--   [ ] Can share as-is
+-   [x] Can share as-is
 -   [ ] Needs modification
 
 ### Required modifications
@@ -84,7 +89,7 @@ Follow the template below for each dataset you're considering.
 
 **Do you have permission to share this data publicly?**
 
--   [ ] Yes
+-   [x] Yes
 -   [ ] No
 -   [ ] Need to confirm
 
@@ -92,7 +97,7 @@ Follow the template below for each dataset you're considering.
 
 -   [ ] Yes
 -   [ ] No
--   [ ] Not applicable (not from an organization)
+-   [x] Not applicable (not from an organization)
 -   [ ] Need to confirm
 
 ------------------------------------------------------------------------
