@@ -35,15 +35,17 @@ Follow the template below for each dataset you're considering.
 
 ### Description
 
-*What does this data contain? Write 1-2 paragraphs describing the dataset.*
+*What does this data contain? Write 1-2 paragraphs describing the dataset:*
+
+I am intending to use the publicly available Living Standardards Measurement Survey - Intergrated Survey of Agriculture (LSMS-ISA) data from the World Bank. The data is captured through the Tanzania National Panel Survey (TZNPS). The TZNPS is a nationally representative household panel surveys that collect information on a wide range of topics including agricultural production, non-farm income generating activities, consumption expenditures, and a wealth of other socioeconomic characteristics. I am using the combined panel from the first four waves.
 
 ### Size and scope
 
-**Number of observations (rows):**
+**Number of observations (rows):** 29,250 rows - one row per (household \* survey round)
 
-**Number of variables (columns):**
+**Number of variables (columns):** 617 columns
 
-**Time period covered:**
+**Time period covered:** Tanzania National Panel Survey (NPS) 2008–2014 Updated Combined Panel
 
 ### Privacy assessment
 
